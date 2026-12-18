@@ -1,0 +1,7 @@
+# Konfigurasi database berisi kredensial lokal/hosting
+config.php
+
+# File sementara dan log
+*.log
+.DS_Store
+Thumbs.db
